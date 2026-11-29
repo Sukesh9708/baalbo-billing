@@ -1,0 +1,7 @@
+{
+  "api": "https://baalbo-billing-api.baalbo.workers.dev",
+  "enforce": true,
+  "grace": 15,
+  "t": 1795972540194,
+  "sig": "96WsqkH4PGfmP0ylDgYcmxk7J1wo17AKHRQQtELq7fZVMBbLBoXQSv6P3SiYVaM_P0OEeryAldAH9eVfFrOECw"
+}
